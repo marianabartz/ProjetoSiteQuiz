@@ -1,0 +1,172 @@
+<!DOCTYPE html> <!--VERSAO HTML-->
+
+<html> <!--ESCOPO INTEIRO-->
+    <head> <!--ONDE ARMAZENA OS META-DADOS - INF QUE NAO APARECEM NA PÁGINA EM SI. EX: URL-->
+        <title>Quiz para programadores: </title> <!--TAG DE TITÚLO-->
+        <meta name="description" content="Um quiz interativo para testar seus conhecimentos"> <!--TAG PARA META-DADOS. É NECESSÁRIO UTILIZAR ATRIBUTOS PARA ESPECIFICAR -->
+    </head>
+    <body> <!--CORPO DA PÁGINA - PARTE VISUAL-->
+        <header>
+            <h1>Quiz interativo para programadores</h1> <!--TÍTULO-->
+            <p>Teste seus conhecimentos em programação e veja qual pontuação voce consegue fazer</p> <!--PARAGRAFO-->
+        </header> <!--CABECALHO-->
+        <main>
+            <!--INTRODUCAO-->
+            <section>
+                <h2>Sobre esse quiz</h2>
+                <p><strong>Este quiz</strong> foi desenvolvido para testar seus conhecimentos em programacao, como <em>linguagens de programacao</em>, conceitos básicos e mais.</p>
+                <p>Voce encontrará diferentes tipos de perguntas, incluindo múltipla escolha, texto e perguntas de data. <br>Desafie-se nesse quiz!</p> <!--br = quebra de linha-->
+                <p>Voce poderá encontrar alguns acronimos como <abbr title="HyperText Markup Language ">HTML</abbr> e <abbr title="Cascading Style Sheets">CSS</abbr>, que sao comumente usados em questoes relacionadas ao desenvolvimento web.</p>
+            </section> <!--TAG QUE SEPARA POR SECOES-->
+            <!--PERGUNTA 1: MÚLTIPLA ESCOLHA-->
+            <section>
+                    <h2>Pergunta 1: Qual linguagem é usada para estruturar páginas web? </h2>
+                    <form> <!--Formuário-->
+                        <input type="radio" value="Python" id="p1a" name="pergunta1"> <!--Opcao de alternativa - selecao-->
+                        <label for="p1a">Python</label> <br> <!--Legenda-->
+                        <input type="radio" value="HTML" id="p1b" name="pergunta1"> <!--Opcao de alternativa - selecao-->
+                        <label for="p1b">HTML</label> <br>
+                        <input type="radio" value="JavaScript" id="p1c" name="pergunta1"> <!--Opcao de alternativa - selecao-->
+                        <label for="p1c">JavaScript</label> <br>
+                        <input type="radio" value="Ruby" id="p1d" name="pergunta1"> <!--Opcao de alternativa - selecao-->
+                        <label for="p1d">Ruby</label>
+                    </form>
+            </section>
+            <!--PERGUNTA 2: TEXTO -->
+            <section>
+                <h2>Pergunta 2: Na URL https: //www.google.com o trecho "google.com" é o ___ </h2>
+                <form>
+                    <input type="text" id="p2" name="pergunta2" placeholder="Digite sua resposta...">
+                </form>
+            </section>
+            <!--PERGUNTA 3: SENHA-->
+            <section>
+                <h2>Pergunta 3: Escreva um exemplo de senha forte:</h2>
+                <form>
+                    <input type="password" id="p3" name="pergunta3" placeholder="Digite uma senha...">
+                </form>
+            </section>
+            <!--PERGUNTA 4: DATA -->
+            <section>
+                <h2>Pergunta 4: Em que ano HTML lancou sua primeira versao?</h2>
+                <form>
+                    <input type="date" id="p4" name="pergunta4">
+                </form>
+            </section>
+            <!--PERGUNTA 5: SELECAO MULTIPLA-->
+            <section>
+                <h2>Pergunta 5: Quais dessas tecnologias sao consideradas linguagens de programacao?</h2>
+                <form>
+                    <input type="checkbox" id="p5a" name="pergunta5" value="JavaScript"> <!--Checkbox permite selecionar mais de uma opcao-->
+                    <label for="p5a">JavaScript</label> <br>
+                    <input type="checkbox" id="p5b" name="pergunta5" value="HTML"> <!--Checkbox permite selecionar mais de uma opcao-->
+                    <label for="p5b">HTML</label> <br>
+                    <input type="checkbox" id="p5c" name="pergunta5" value="Java"> <!--Checkbox permite selecionar mais de uma opcao-->
+                    <label for="p5c">Java</label> <br>
+                    <input type="checkbox" id="p5d" name="pergunta5" value="CSS"> <!--Checkbox permite selecionar mais de uma opcao-->
+                    <label for="p5d">CSS</label> <br>
+
+                </form>
+            </section>
+            <!--PERGUNTA 6: UPLOAD DE ARQUIVO-->
+            <section>
+                <h2>Pergunta 6: Faca o upload de um arquivo contendo código HTML</h2>
+                <form>
+                    <input type="file" id="p6" name="pergunta6" >
+                </form>
+            </section>
+            <!--PERGUNTA 7: MENU SUSPENSO-->
+            <section>
+                <h2>Pergunta 7: Selecione o atributo do input que define o seu tipo:</h2>
+                <form>
+                    <select name="pergunta7" id="p7">
+                        <option value="id">id</option>
+                        <option value="type">type</option>
+                        <option value="placeholder">placeholder</option>
+                    </select>
+                </form>
+            </section>
+            <!--PERGUNTA 8: IMAGEM-->
+            <section>
+                <h2>Pergunta 8: Qual linguagem de programacao é representada pelo logotipo abaixo?</h2>
+                <figure>
+                    <img src="download.png" alt="Logotipo de uma lingaugem de programacao"> <br>
+                <figcaption>Figura 1: Logotipo de uma linguagem de programacao</figcaption>
+                </figure>
+                <input type="text" id="p8" name="pergunta8" placeholder="Digite a sua resposta...">
+            </section>
+            <!--TABELA DE PONTUACAO-->
+            <section>
+                <h2>Tabela de Pontuacao</h2>
+                <table border="1"> <!--TAG PARA TABELA e BORDER de borda-->
+                    <thead> <!--CABECALHO DE TABELA-->
+                      <th>Pontuacao</th>  
+                      <th>Avalicacao</th>
+                    </thead>
+                    <tbody><!--CORPO DE TABELA-->
+                        <tr> <!--TAG PARA LINHA-->
+                            <td> 0-2</td> <!--TAG PARA O VALOR-->
+                            <td> Nao desista! Cada tentativa é uma oportunidade aprendizado</td>
+                        </tr>
+                        <tr> 
+                            <td> 3-4</td>
+                            <td> Voce ainda precisa melhorar! Que tal estudar mais sobre programacao</td>
+                        </tr>
+                        <tr> 
+                            <td> 5-7</td>
+                            <td> Bom! Seu conhecimento em programacao está satisfatório</td>
+                        </tr>
+                        <tr> 
+                            <td> 8</td>
+                            <td> Perfeito! Voce esta muito bem informado sobre programacao</td>
+                        </tr>
+                    </tbody>
+                    <tfoot><!--RODAPE DE TABELA-->
+                        <tr>
+                            <td colspan="2">Boa sorte na próxima. Siga estudando! </td> <!--colspan="2" EQUIVALE A QUANTAS COLUNAS EU QUERO OCUPAR -->
+                        </tr>
+                    </tfoot>
+                </table>
+            </section>
+            <!--LISTA DE RESPOSTAS-->
+            <section>
+                <h2>Verifique suas respostas:</h2>
+                <details>
+                    <summary>Clique aqui para ver as respostas do quiz</summary>
+                    <ol> <!--TAG PARA LINHA-->
+                        <li>HTML</li> <!--TAG PARA VALOR-->
+                        <li>DOMÍNIO</li>
+                        <li>Ab2345!@nesuko%#</li>
+                        <li>1991</li>
+                        <li>JavaScript, Java</li>
+                        <li>Arquivo deve ter extensao HTML</li>
+                        <li>Type</li>
+                        <li>Java</li>
+                    </ol> 
+                    </details>
+            </section>
+            <!--FORMULÁRIO DE FEEDBACK-->
+            <section>
+                <h2>Nos de o seu feedback: </h2>
+                <form>
+                    <fieldset> <!-- TAG PARA CRIAR UMA BORDA VISIVEL-->
+                        <legend>Informacoes de contato</legend>
+                        <label for="name">Nome:</label>
+                        <input type="text" id="name" name="name"><br>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email"><br>
+                        <label for="comments">Comentário:</label><br>
+                        <textarea id="comments" name="comments" rows="4" cols="50" placeholder="Digite aqui o seu feedback..."></textarea> <br><!--TAG PARA AREA DE COMENTARIO MAIOR. ROWS = LINHAS. COLS = COLUNAS-->
+                        <button onclick="alert('FEEDBACK ENVIADO')">Envie o seu feedback</button>
+                    </fieldset>    
+                </form>
+
+            </section>
+        </main> <!--CONTEUDO PRINCIPAL-->
+        <footer><!--RODAPÉ-->
+            <p> &copy Quiz para programadores. Todos os direitos reservados.</p> <!-- &copy = símbolo que fica na frente do texto-->
+            <p>Para conhecer mais sobre mim, <a href="sobremim.html" target="_blank">clique aqui</a></p> <!--target="_blank" - ABRE UMA PÁGINA SEM FECHAR A DO SITE ORIGINAL-->
+        </footer> 
+    </body> <!--ONDE FICA AS INFORMACOES PRINCIPAIS DA PÁGINA DO SITE-->
+
+</html>
